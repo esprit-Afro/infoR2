@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio ESPRIT NIANG</title>
+    <link rel="stylesheet" href="fichier.css">
+</head>
+<body>
+    <!-- en-tête de mon travail-->
+    <header>
+        <h1>Mon Portfolio ESPRIT NIANG </h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Présentation de ESPRIT NIANG  -->
+    <section id="accueil">
+        <h2>Présente Moi </h2>
+        <p>Je m'appelle <strong>Esprit NIANG</strong>, Formateur en <strong>Informatique</strong>. 
+           Je suis passionné par le développement web, le design et les nouvelles technologies et Consultant en IT</p>
+    </section>
+
+    <!-- Mes Projets -->
+    <section id="projets">
+        <h2>Mes Projets</h2>
+        <ul>
+            <li><strong>Projet 1 :</strong> Chef de projet IT chez Dakartech - Création d’un site responsive.</li>
+            <li><strong>Projet 2 :</strong> Application To-Do List - Gestion des tâches avec JavaScript.</li>
+            <li><strong>Projet 3 :</strong> Site portefolio - Présentation de mes projets et compétences.</li>
+        </ul>
+    </section>
+
+    <!-- Tableau des compétences -->
+    <section>
+        <h2>Mes Compétences</h2>
+        <table>
+            <tr>
+                <th>Compétence</th>
+                <th>Niveau</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Avancé</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Avancé</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>Avancé</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Galerie -->
+    <section>
+        <h2>Galerie</h2>
+        <div class="galerie">
+            <img src="ppdave.jpg" alt="Photo 1">
+            <img src="ppdave.jpg" alt="Photo 2">
+        </div>
+    </section>
+
+    <!-- Formulaire de contact -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <form>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+</body>
+</html>
